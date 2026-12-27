@@ -2,77 +2,213 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device‑width, initial-scale=1.0" />
-  <title>Albert Lemos – Consultor de tecnologia</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Albert Bitencourte de Lemos – Engenheiro de software</title>
   <link rel="stylesheet" href="styles.css" />
+  <script src="tabs.js" defer></script>
 </head>
 <body>
-  <header class="hero">
-    <div class="hero-content">
-      <h1>Albert Lemos</h1>
-      <p class="subtitle">Eu construo soluções para a web.</p>
-      <p><a class="btn" href="#about">Saiba mais</a></p>
-    </div>
-    <nav class="social-nav">
-      <a href="https://github.com/albertlemosbr" target="_blank">GitHub</a>
-      <a href="https://www.linkedin.com/in/albertbitencourte/" target="_blank">LinkedIn</a>
-      <a href="mailto:albert.bit8@gmail.com">Email</a>
+  <svg class="icon-library" aria-hidden="true">
+    <symbol id="icon-github" viewBox="0 0 24 24"><path d="M12 1a11 11 0 0 0-3.5 21.4c.6.1.8-.2.8-.5v-2c-3 .7-3.7-1.3-3.7-1.3-.5-1.3-1.2-1.6-1.2-1.6-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 1.7 2.5 1.2 3.1.9.1-.7.4-1.2.7-1.5-2.4-.3-5-1.2-5-5.4 0-1.2.4-2.2 1.1-3-.1-.3-.5-1.4.1-3 0 0 .9-.3 3 1a11 11 0 0 1 5.6 0c2.1-1.3 3-1 3-1 .6 1.6.2 2.7.1 3 .7.8 1.1 1.8 1.1 3 0 4.2-2.6 5.1-5 5.4.4.4.7 1 .7 2v3c0 .3.2.6.8.5A11 11 0 0 0 12 1"/></symbol>
+    <symbol id="icon-linkedin" viewBox="0 0 24 24"><path d="M2 8h4v14H2zM2 2h4v4H2zM9 8h4v2c2-4 9-4 9 3v9h-4v-8q0-3-2.5-3T13 14v8H9z"/></symbol>
+    <symbol id="icon-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="icon-e-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M3 6l9 7 9-7"/></symbol>
+  </svg>
+  <header id="inicio">
+    <a class="brand" href="#inicio">&lt;<b>Albert Lemos</b> /&gt;</a>
+    <nav aria-label="Principal">
+      <a href="#about">Sobre mim</a>
+      <a href="#experience">Currículo</a>
+      <a href="#contact">Contato</a>
     </nav>
+    <button id="theme" aria-label="Ativar tema claro" hidden></button>
   </header>
+  <main>
+    <section id="about" class="hero">
+      <div>
+        <p class="hello">Olá, eu sou</p>
+        <h1>Albert Lemos<span>.</span></h1>
+        <p class="role">Engenheiro de software</p>
+        <p>Há mais de 10 anos trabalho com desenvolvimento de software. Para resolver um problema, começo ouvindo quem convive com ele. Aproximo as equipes de negócio e tecnologia, traduzo necessidades em decisões técnicas e ajudo o time a avaliar alternativas e colocar a solução em prática.</p>
+        <div class="actions">
+          <a class="btn" href="#experience">Minha trajetória ↓</a>
+          <a href="https://github.com/albertlemosbr" aria-label="GitHub"><svg aria-hidden="true"><use href="#icon-github"/></svg></a>
+          <a href="https://www.linkedin.com/in/albertbitencourte/" aria-label="LinkedIn"><svg aria-hidden="true"><use href="#icon-linkedin"/></svg></a>
+          <a href="https://www.instagram.com/albertb8/" aria-label="Instagram"><svg aria-hidden="true"><use href="#icon-instagram"/></svg></a>
+          <a href="mailto:albert.bit8@gmail.com" aria-label="E-mail"><svg aria-hidden="true"><use href="#icon-e-mail"/></svg></a>
+        </div>
+      </div>
+      <div class="profile">
+        <div class="portrait">
+          <img src="albert-lemos.png" alt="Albert Bitencourte de Lemos" width="1272" height="1278" fetchpriority="high">
+        </div>
+        <svg class="signature" viewBox="0 0 340 102" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6 73Q20 71 51 19Q64-3 58 21Q45 84 63 62M15 53Q45 45 76 47"/>
+          <path d="M60 65C78 53 102 3 88 16S55 91 84 60Q107 30 110 14C99 10 78 79 90 68C111 45 94 39 89 57Q90 74 116 54C123 43 106 46 106 62Q106 77 132 47L124 65Q136 42 141 51Q147 57 156 43M169 20Q126 95 169 58M141 39L181 35"/>
+          <path d="M193 45C224 37 241-4 222 12C205 25 207 67 177 73Q185 60 211 69Q225 74 242 53C244 41 226 55 232 65Q238 73 255 48L247 65Q270 35 261 62Q282 37 274 60Q272 72 287 55M295 50C283 44 274 76 290 63Q302 50 291 50Q295 63 317 44C299 53 329 61 305 66Q317 65 334 54"/>
+          <path d="M55 91Q166 72 307 78" stroke="var(--mint)" stroke-width="2"/>
+        </svg>
+      </div>
+    </section>
+    <nav class="section sections" aria-label="Seções do currículo">
+        <a href="#experience">Experiência</a>
+        <a href="#skills">Habilidades</a>
+        <a href="#education">Formação</a>
+        <a href="#talks">Palestras</a>
+        <a href="#companies">Empresas impactadas</a>
+      </nav>
 
-  <section id="about" class="section">
-    <h2>Sobre mim</h2>
-    <p>
-        Sou desenvolvedor de software com mais de 10 anos de experiência na construção de soluções robustas, escaláveis e alinhadas às necessidades reais do negócio. Ao longo da minha trajetória, atuei em projetos de diferentes tamanhos e complexidades, colaborando com equipes diversas e adaptando-me com agilidade a diferentes ambientes de trabalho.
-    </p>
-    <p>
-        Tenho forte domínio em metodologias ágeis como <strong>Scrum</strong> e <strong>Kanban</strong>, atuando desde a concepção até a entrega de valor contínua. Uma das minhas principais habilidades é <strong>levantar requisitos de forma clara e eficiente</strong>, trabalhando lado a lado com stakeholders para entender o problema real e propor <strong>melhorias que realmente impactam a experiência do usuário e o sucesso do produto</strong>.
-    </p>
-    <p>
-        Minha stack principal inclui <strong>C#, .NET Core, Node.js, JavaScript, Nest.JS, Python, Angular e React</strong>, com foco constante em boas práticas como <strong>testes unitários, CI/CD, e cobertura de código</strong>. Tenho sólida experiência com <strong>arquiteturas como DDD, MVC e microsserviços</strong>, além de integrações com <strong>mensagerias</strong>, e ambientes em nuvem (<strong>Azure e AWS</strong>).
-    </p>
-    <p>
-        Em relação a bancos de dados, trabalho com <strong>PostgreSQL, SQL Server e Oracle</strong>, sempre buscando performance, segurança e integridade dos dados.
-    </p>
-    <p>
-        Mais do que entregar código, gosto de <strong>entregar soluções inteligentes, sustentáveis e com impacto real</strong>, colaborando ativamente na <strong>evolução técnica e funcional dos produtos</strong> com os quais me envolvo.
-    </p>
-  </section>
+    <section id="experience" class="section">
+      <h2>Experiência profissional</h2>
+      <article class="job">
+        <img class="company-logo" src="logos/buildbox.png" width="48" height="48" alt="" loading="lazy">
+        <h3>Build Box</h3>
+        <p class="meta">out/2024 – atual</p>
 
-  <!-- <section id="experience" class="section">
-    <h2>Experiência</h2>
-    <div class="job">
-      <h3>Empresa X — Cargo</h3>
-      <p>Jan 2022 – Hoje</p>
-      <p>Descrição breve do que você fez.</p>
-    </div>
-    <div class="job">
-      <h3>Empresa Y — Cargo</h3>
-      <p>Mar 2020 – Dez 2021</p>
-      <p>Descrição breve do que você fez.</p>
-    </div>
-  </section>
+        <h4>Team Leader</h4>
+        <p class="meta">jun/2026 – atual</p>
+        <p>Sou responsável pela gestão de pessoas no departamento, com foco na conduta profissional e no desempenho de cada integrante.</p>
 
-  <section id="projects" class="section">
-    <h2>Projetos</h2>
-    <ul class="projects-list">
-      <li><strong>Projeto A</strong> — pequena descrição.</li>
-      <li><strong>Projeto B</strong> — pequena descrição.</li>
-    </ul>
-  </section> -->
+        <h4>Líder técnico</h4>
+        <p class="meta">out/2025 – jun/2026</p>
+        <p>Assumi a liderança técnica do projeto da Premier Pet. Conduzi mentorias e padronizei as práticas de desenvolvimento para fortalecer as competências técnicas da equipe.</p>
 
-  <section id="skills" class="section">
-    <h2>Habilidades</h2>
-    <ul class="skills-list">
-      <li>HTML, CSS, JavaScript</li>
-      <li>React, Node.js, Nest.js</li>
-      <li>C#, .Net Core</li>
-      <li>Inglês</li>
-    </ul>
-  </section>
+        <h4>Desenvolvedor .NET sênior</h4>
+        <p class="meta">out/2024 – out/2025</p>
+        <p>No projeto da Premier Pet, atualizei a API para uma versão mais recente, ampliei a cobertura de testes unitários e melhorei a qualidade dos serviços.</p>
+      </article>
+      <article class="job">
+        <img class="company-logo" src="logos/mzgroup.png" width="48" height="48" alt="" loading="lazy">
+        <h3>MZ Group</h3>
+        <p class="meta">Engenheiro de software · jun/2023 – out/2024 · São Paulo · Remoto</p>
+        <p>Trabalhei no <strong>Shareholders</strong>, produto que reunia milhares de registros e planilhas sobre as ações negociadas na B3, a bolsa de valores brasileira. Meu desafio era disponibilizar esse volume de dados aos clientes para que pudessem avaliar quais ações comprar ou vender e em que momento.</p>
+        <p>Analisei problemas técnicos, desenvolvi APIs REST e ferramentas de extração de dados da web e cuidei da manutenção dessas soluções com TypeScript, Node.js, Python e SQL.</p>
+      </article>
+      <article class="job">
+        <img class="company-logo" src="logos/envolti.png" width="48" height="48" alt="" loading="lazy">
+        <h3>ENVOLTI Sistemas de Informação</h3>
+        <p class="meta">Engenheiro de software · mar/2022 – jun/2023 · Blumenau</p>
+        <p>Coordenei a equipe e levantei os requisitos de um aplicativo móvel de uso interno da <strong>Malwee</strong>. Integrado diretamente ao SAP da empresa, o aplicativo ajudava os gerentes comerciais a vender roupas para lojistas.</p>
+        <p>Também conduzi reuniões técnicas com clientes, analisei sistemas, implementei soluções e apoiei o recrutamento.</p>
+      </article>
+      <article class="job">
+        <img class="company-logo" src="logos/actdigital.png" width="48" height="48" alt="" loading="lazy">
+        <h3>Act Digital</h3>
+        <p class="meta">Engenheiro de software · mai/2021 – mar/2022 · São Paulo · Remoto</p>
+        <p>Minha primeira experiência internacional foi no projeto Move, da <strong>Moderna</strong>. Fui responsável por migrar o front-end dos sistemas de laboratório de AngularJS (versão 1) para Angular 13, a versão mais recente na época, usando TypeScript.</p>
+      </article>
+      <article class="job">
+        <img class="company-logo" src="logos/nava.png" width="48" height="48" alt="" loading="lazy">
+        <h3>Nava</h3>
+        <p class="meta">Engenheiro de software · fev/2021 – mai/2021 · São Paulo · Remoto</p>
+        <p>Participei da migração do .NET Framework para o .NET Core e fui responsável por microsserviços do Banco Safra em C# com Entity Framework, SQL Server e Azure.</p>
+      </article>
+      <article class="job">
+        <img class="company-logo" src="logos/kovi.png" width="48" height="48" alt="" loading="lazy">
+        <h3>Kovi</h3>
+        <p class="meta">Engenheiro de software · set/2020 – fev/2021 · São Paulo</p>
+        <p>Desenvolvi microsserviços de pagamentos com Node.js, TypeScript e AWS Lambda e escrevi testes com Jest.</p>
+      </article>
+      <article class="job">
+        <img class="company-logo" src="logos/remessaonline.png" width="48" height="48" alt="" loading="lazy">
+        <h3>Remessa Online (Bee Tech)</h3>
+        <p class="meta">Engenheiro de software · jul/2019 – set/2020 · São Paulo</p>
+        <p>Fiz parte da equipe responsável pelo <strong>HubSpot</strong>, o CRM da Remessa Online na época. Trabalhei com Node.js, RabbitMQ, AWS e Jest em integrações que levavam um grande volume de dados dos sistemas internos da empresa para o CRM.</p>
+        <p>Com essas informações à disposição no HubSpot, os operadores conseguiram realizar mais vendas, o que gerou um retorno significativo para a empresa.</p>
+      </article>
+      <article class="job">
+        <img class="company-logo" src="logos/brq.png" width="48" height="48" alt="" loading="lazy">
+        <h3>BRQ</h3>
+        <p class="meta">Engenheiro de software · mai/2018 – abr/2019 · São Paulo</p>
+        <p>Na BRQ, trabalhei em três projetos com C#, ASP.NET Core, SQL Server, Node.js e Angular.</p>
+        <p><strong>Unibanco</strong> — Desenvolvi uma aplicação de ensino com vídeos e avaliações para crianças do ensino fundamental sem acesso à educação especializada.</p>
+        <p><strong>Kobold</strong> — Participei da implementação de um sistema baseado em blockchain para evitar divergências de informações entre as áreas da empresa.</p>
+        <p><strong>Banco Itaú</strong> — Trabalhei em uma aplicação que integrava planilhas do Excel à plataforma <strong>Bloomberg</strong>.</p>
+      </article>
+      <article class="job">
+        <img class="company-logo" src="logos/fcamara.png" width="48" height="48" alt="" loading="lazy">
+        <h3>FCamara Consulting &amp; Training</h3>
+        <p class="meta">Engenheiro de software · dez/2016 – mai/2018 · São Paulo</p>
+        <p>Atuei em dois grandes projetos na FCamara. Um deles foi na <strong>Foxbit</strong>, uma corretora de criptomoedas. Lá, desenvolvi software com Node.js, C# e SQL e aprendi na prática como funcionam as criptomoedas e a tecnologia blockchain.</p>
+        <p>Acompanhei a Foxbit crescer de uma equipe de seis pessoas em uma sala para uma empresa com mais de 100 funcionários.</p>
+        <p>O segundo projeto foi na <strong>Linx</strong>, empresa de tecnologia para o varejo e meios de pagamento. Integrei bancos de dados de diversos clientes à ferramenta de ELT da Linx, com destaque para a <strong>Hering</strong>. Também usei ASP.NET Core e SQL Server em integrações de ERP e entre lojas físicas e virtuais.</p>
+      </article>
+      <article class="job">
+        <img class="company-logo" src="logos/safra.png" width="48" height="48" alt="" loading="lazy">
+        <h3>Banco Safra</h3>
+        <p class="meta">Engenheiro de software · mar/2016 – set/2016 · São Paulo</p>
+        <p>Fui responsável pelo sistema que o banco usava para registrar os processos de busca e apreensão de veículos financiados e os leilões dos veículos recolhidos por falta de pagamento. Desenvolvi aplicações web com ASP.NET clássico e banco de dados Oracle.</p>
+      </article>
+      <article class="job">
+        <img class="company-logo" src="logos/famesp.png" width="48" height="48" alt="" loading="lazy">
+        <h3>FAMESP – Faculdade Método de São Paulo</h3>
+        <p class="meta">Engenheiro de software · mai/2015 – dez/2016 · São Paulo</p>
+        <p>Fui responsável pelo sistema acadêmico de gestão de matrículas, notas e faltas dos alunos. Desenvolvi aplicações web em C# com ASP.NET MVC e também colaborei na criação de ferramentas para demandas pontuais, como pesquisas para o MEC.</p>
+      </article>
+    </section>
 
-  <footer class="footer">
-    <p>© 2025 Albert Lemos</p>
+    <section id="skills" class="section">
+      <h2>Habilidades</h2>
+      <dl>
+        <dt>Back-end e APIs</dt>
+        <dd>C#, .NET Core, ASP.NET, Node.js, NestJS, Python, Java e REST</dd>
+        <dt>Front-end</dt>
+        <dd>HTML, CSS, JavaScript, TypeScript, Angular e React</dd>
+        <dt>Dados e infraestrutura</dt>
+        <dd>PostgreSQL, SQL Server, Oracle, RabbitMQ, Azure e AWS Lambda</dd>
+        <dt>Arquitetura e qualidade</dt>
+        <dd>DDD, MVC, microsserviços, testes unitários, Jest, cobertura de código e CI/CD</dd>
+        <dt>Trabalho em equipe</dt>
+        <dd>Scrum, Kanban, análise de requisitos, raciocínio lógico e comunicação com clientes e equipes técnicas</dd>
+        <dt>Idioma</dt>
+        <dd>Inglês</dd>
+      </dl>
+    </section>
+
+    <section id="education" class="section">
+      <h2>Formação e cursos</h2>
+      <article>
+        <h3>Tecnólogo em Análise e Desenvolvimento de Sistemas</h3>
+        <p class="meta">Faculdade Impacta de Tecnologia · 2013–2016 · São Paulo</p>
+        <p>Estudei Java, Oracle, processos e estruturas de dados em aulas práticas.</p>
+      </article>
+      <article>
+        <h3>Web Standards</h3>
+        <p class="meta">LGroup · 2015 · São Paulo</p>
+        <p>Curso de fundamentos da web com HTML, CSS, JavaScript e jQuery.</p>
+      </article>
+      <article>
+        <h3>Comunicação Social com ênfase em Publicidade e Propaganda</h3>
+        <p class="meta">Anhanguera Educacional · 2011–2013 · São Paulo</p>
+        <p>Estudei como identificar o público de um produto e adaptar a comunicação a ele.</p>
+      </article>
+    </section>
+
+    <section id="talks" class="section">
+      <h2>Palestras</h2>
+      <h3>Como o Blockchain pode mudar sua vida</h3>
+      <p class="meta">Campus Party · 2017 · Belo Horizonte</p>
+      <p>Minha experiência em startups de criptomoedas me levou a dar palestras sobre blockchain. A maior delas foi na Campus Party.</p>
+    </section>
+    <section id="companies" class="section">
+      <h2>Logos que já atuei</h2>
+      <div class="carousel" role="group" aria-roledescription="carrossel" aria-label="Empregadores e clientes de consultoria">
+        <button type="button" aria-label="Empresa anterior" aria-controls="company-list">←</button>
+        <ul id="company-list" tabindex="0" aria-label="Empresas"></ul>
+        <button type="button" aria-label="Próxima empresa" aria-controls="company-list">→</button>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <h2>Vamos conversar?</h2>
+    <nav aria-label="Contato">
+      <a href="https://github.com/albertlemosbr"><svg aria-hidden="true"><use href="#icon-github"/></svg>GitHub</a>
+      <a href="https://www.linkedin.com/in/albertbitencourte/"><svg aria-hidden="true"><use href="#icon-linkedin"/></svg>LinkedIn</a>
+      <a href="https://www.instagram.com/albertb8/"><svg aria-hidden="true"><use href="#icon-instagram"/></svg>Instagram</a>
+      <a href="mailto:albert.bit8@gmail.com"><svg aria-hidden="true"><use href="#icon-e-mail"/></svg>albert.bit8@gmail.com</a>
+    </nav>
+    <a href="#inicio">Voltar ao início ↑</a>
   </footer>
 </body>
 </html>
